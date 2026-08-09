@@ -5,14 +5,9 @@
 ![Stars](https://img.shields.io/github/stars/AllenLiu2026/chat-encryption-and-decryption?style=social)
 
 ## 项目简介
-- 一个使用 C++ 实现的简单聊天加密解密工具
-- 支持多行加密
-- 换行+ Ctrl Z +换行结束
-
-## 功能特性
-- 支持 **加密/解密** 多行文本
-- 易于扩展和修改
-- Beginner-friendly，新手友好
+- 支持多行文字加密解密
+- 换行+Ctrl Z+换行结束
+- 秘钥支持中英文和各种符号
 
 ## 使用示例
 ```
@@ -63,9 +58,4 @@ text测试123
 ```
 -static-libstdc++ -static-libgcc
 ```
-
-## 贡献说明
-欢迎大家提交PR或者Issue！
-
-## License
-MIT
+## 有问题欢迎大家提交PR或者Issue！
